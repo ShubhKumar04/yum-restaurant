@@ -1,0 +1,33 @@
+/* Restaurant card hover effect */
+.card {
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2) !important;
+}
+
+.card:hover .card-title {
+  color: #667eea;
+}
+
+/* Badge styling */
+.badge {
+  font-size: 0.85rem;
+  padding: 0.4rem 0.8rem;
+}
+
+/* Loading spinner */
+.spinner-border {
+  width: 3rem;
+  height: 3rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+  .display-4 {
+    font-size: 2rem;
+  }
+}

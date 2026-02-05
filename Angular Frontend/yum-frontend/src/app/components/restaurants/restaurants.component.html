@@ -1,0 +1,64 @@
+<div class="container-fluid py-5" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh;">
+  <div class="container">
+    <!-- Header -->
+    <div class="mb-5">
+      <h1 class="display-4 fw-bold text-white mb-2">Restaurants</h1>
+      <p class="text-white-50 lead">Discover amazing restaurants and order delicious food</p>
+    </div>
+
+    <!-- Loading/Error States -->
+    <div *ngIf="loading" class="text-center py-5">
+      <div class="spinner-border text-white" role="status">
+        <span class="visually-hidden">Loading...</span>
+      </div>
+      <p class="text-white mt-3">Loading restaurants...</p>
+    </div>
+
+    <div *ngIf="error && !loading" class="alert alert-danger alert-dismissible fade show" role="alert">
+      <strong>Error!</strong> {{ error }}
+      <button type="button" class="btn-close" (click)="error = null"></button>
+    </div>
+
+    <!-- Restaurants Grid -->
+    <div *ngIf="!loading && restaurants.length > 0" class="row g-4">
+      <div class="col-lg-4 col-md-6 col-sm-12" *ngFor="let restaurant of restaurants">
+        <div class="card h-100 shadow-lg border-0" style="transition: transform 0.3s, box-shadow 0.3s;">
+          <div class="card-body d-flex flex-column">
+            <!-- Restaurant Name -->
+            <h5 class="card-title fw-bold text-dark mb-2">{{ restaurant.name || 'Unnamed Restaurant' }}</h5>
+            
+            <!-- Location -->
+            <p class="card-text text-muted mb-3">
+              <i class="bi bi-geo-alt"></i> {{ restaurant.location || 'Location unknown' }}
+            </p>
+
+            <!-- Status Badge -->
+            <div class="mb-3">
+              <span *ngIf="restaurant.isActive" class="badge bg-success">Active</span>
+              <span *ngIf="!restaurant.isActive" class="badge bg-danger">Inactive</span>
+            </div>
+
+            <!-- Buttons -->
+            <div class="mt-auto d-flex gap-2">
+              <a class="btn btn-primary flex-grow-1" [routerLink]="['/menu', restaurant.restaurantId]" [queryParams]="{ name: restaurant.name }">
+                <i class="bi bi-search"></i> View Menu
+              </a>
+              <button *ngIf="isAdmin()" class="btn btn-outline-secondary">
+                <i class="bi bi-pencil"></i> Edit
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Empty State -->
+    <div *ngIf="!loading && restaurants.length === 0" class="text-center py-5">
+      <div class="mb-4">
+        <i class="bi bi-inbox" style="font-size: 4rem; color: rgba(255,255,255,0.5);"></i>
+      </div>
+      <h5 class="text-white">No restaurants found</h5>
+      <p class="text-white-50">Check back later for more options</p>
+    </div>
+  </div>
+</div>

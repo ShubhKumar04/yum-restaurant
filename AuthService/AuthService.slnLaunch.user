@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "AuthService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\RestaurantService\\RestaurantService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\ApiGateway\\ApiGateway.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

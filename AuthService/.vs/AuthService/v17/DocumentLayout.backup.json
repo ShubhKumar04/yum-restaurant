@@ -1,0 +1,370 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\AuthService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{30502CB2-001F-4903-9C32-9FBFB3ABC895}|..\\RestaurantService\\RestaurantService.csproj|c:\\users\\dell\\desktop\\shubh\\projects\\dotnet\\capstone project resturant\\restaurantservice\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30502CB2-001F-4903-9C32-9FBFB3ABC895}|..\\RestaurantService\\RestaurantService.csproj|c:\\users\\dell\\desktop\\shubh\\projects\\dotnet\\capstone project resturant\\restaurantservice\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30502CB2-001F-4903-9C32-9FBFB3ABC895}|..\\RestaurantService\\RestaurantService.csproj|c:\\users\\dell\\desktop\\shubh\\projects\\dotnet\\capstone project resturant\\restaurantservice\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BFFBE-19A9-4DEF-998B-510127D60D5E}|AuthService.csproj|c:\\users\\dell\\desktop\\shubh\\projects\\dotnet\\capstone project resturant\\authservice\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097BFFBE-19A9-4DEF-998B-510127D60D5E}|AuthService.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A4971F-8361-4D7C-9598-291EF12A8211}|..\\ApiGateway\\ApiGateway.csproj|c:\\users\\dell\\desktop\\shubh\\projects\\dotnet\\capstone project resturant\\apigateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BFFBE-19A9-4DEF-998B-510127D60D5E}|AuthService.csproj|c:\\users\\dell\\desktop\\shubh\\projects\\dotnet\\capstone project resturant\\authservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{097BFFBE-19A9-4DEF-998B-510127D60D5E}|AuthService.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30502CB2-001F-4903-9C32-9FBFB3ABC895}|..\\RestaurantService\\RestaurantService.csproj|c:\\users\\dell\\desktop\\shubh\\projects\\dotnet\\capstone project resturant\\restaurantservice\\controllers\\restaurantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30502CB2-001F-4903-9C32-9FBFB3ABC895}|..\\RestaurantService\\RestaurantService.csproj|c:\\users\\dell\\desktop\\shubh\\projects\\dotnet\\capstone project resturant\\restaurantservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A4971F-8361-4D7C-9598-291EF12A8211}|..\\ApiGateway\\ApiGateway.csproj|c:\\users\\dell\\desktop\\shubh\\projects\\dotnet\\capstone project resturant\\apigateway\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36A4971F-8361-4D7C-9598-291EF12A8211}|..\\ApiGateway\\ApiGateway.csproj|c:\\users\\dell\\desktop\\shubh\\projects\\dotnet\\capstone project resturant\\apigateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BFFBE-19A9-4DEF-998B-510127D60D5E}|AuthService.csproj|c:\\users\\dell\\desktop\\shubh\\projects\\dotnet\\capstone project resturant\\authservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097BFFBE-19A9-4DEF-998B-510127D60D5E}|AuthService.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BFFBE-19A9-4DEF-998B-510127D60D5E}|AuthService.csproj|c:\\users\\dell\\desktop\\shubh\\projects\\dotnet\\capstone project resturant\\authservice\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097BFFBE-19A9-4DEF-998B-510127D60D5E}|AuthService.csproj|solutionrelative:models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BFFBE-19A9-4DEF-998B-510127D60D5E}|AuthService.csproj|c:\\users\\dell\\desktop\\shubh\\projects\\dotnet\\capstone project resturant\\authservice\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097BFFBE-19A9-4DEF-998B-510127D60D5E}|AuthService.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30502CB2-001F-4903-9C32-9FBFB3ABC895}|..\\RestaurantService\\RestaurantService.csproj|c:\\users\\dell\\desktop\\shubh\\projects\\dotnet\\capstone project resturant\\restaurantservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30502CB2-001F-4903-9C32-9FBFB3ABC895}|..\\RestaurantService\\RestaurantService.csproj|c:\\users\\dell\\desktop\\shubh\\projects\\dotnet\\capstone project resturant\\restaurantservice\\data\\restaurantdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30502CB2-001F-4903-9C32-9FBFB3ABC895}|..\\RestaurantService\\RestaurantService.csproj|c:\\users\\dell\\desktop\\shubh\\projects\\dotnet\\capstone project resturant\\restaurantservice\\models\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30502CB2-001F-4903-9C32-9FBFB3ABC895}|..\\RestaurantService\\RestaurantService.csproj|c:\\users\\dell\\desktop\\shubh\\projects\\dotnet\\capstone project resturant\\restaurantservice\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30502CB2-001F-4903-9C32-9FBFB3ABC895}|..\\RestaurantService\\RestaurantService.csproj|c:\\users\\dell\\desktop\\shubh\\projects\\dotnet\\capstone project resturant\\restaurantservice\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30502CB2-001F-4903-9C32-9FBFB3ABC895}|..\\RestaurantService\\RestaurantService.csproj|c:\\users\\dell\\desktop\\shubh\\projects\\dotnet\\capstone project resturant\\restaurantservice\\models\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30502CB2-001F-4903-9C32-9FBFB3ABC895}|..\\RestaurantService\\RestaurantService.csproj|c:\\users\\dell\\desktop\\shubh\\projects\\dotnet\\capstone project resturant\\restaurantservice\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{097BFFBE-19A9-4DEF-998B-510127D60D5E}|AuthService.csproj|c:\\users\\dell\\desktop\\shubh\\projects\\dotnet\\capstone project resturant\\authservice\\data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{097BFFBE-19A9-4DEF-998B-510127D60D5E}|AuthService.csproj|solutionrelative:data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ocelot.json",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\ApiGateway\\ocelot.json",
+              "RelativeDocumentMoniker": "..\\ApiGateway\\ocelot.json",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\ApiGateway\\ocelot.json",
+              "RelativeToolTip": "..\\ApiGateway\\ocelot.json",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-04T21:41:46.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RestaurantController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\Controllers\\RestaurantController.cs",
+              "RelativeDocumentMoniker": "..\\RestaurantService\\Controllers\\RestaurantController.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\Controllers\\RestaurantController.cs",
+              "RelativeToolTip": "..\\RestaurantService\\Controllers\\RestaurantController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T18:38:17.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\AuthService\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\AuthService\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T13:57:59.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MenuController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\Controllers\\MenuController.cs",
+              "RelativeDocumentMoniker": "..\\RestaurantService\\Controllers\\MenuController.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\Controllers\\MenuController.cs",
+              "RelativeToolTip": "..\\RestaurantService\\Controllers\\MenuController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T16:15:45.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\AuthService\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\AuthService\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-04T13:30:08.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "..\\RestaurantService\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\Controllers\\CartController.cs",
+              "RelativeToolTip": "..\\RestaurantService\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwBwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T16:19:51.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "..\\RestaurantService\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "..\\RestaurantService\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T16:20:45.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "..\\RestaurantService\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\Models\\OrderItem.cs",
+              "RelativeToolTip": "..\\RestaurantService\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T15:55:27.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\Program.cs",
+              "RelativeDocumentMoniker": "..\\RestaurantService\\Program.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\Program.cs",
+              "RelativeToolTip": "..\\RestaurantService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwAMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T16:03:48.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\ApiGateway\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ApiGateway\\Program.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\ApiGateway\\Program.cs",
+              "RelativeToolTip": "..\\ApiGateway\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T21:42:36.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\ApiGateway\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "..\\ApiGateway\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\ApiGateway\\Properties\\launchSettings.json",
+              "RelativeToolTip": "..\\ApiGateway\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-04T21:44:06.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\AuthService\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\AuthService\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T13:50:35.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\RestaurantService\\appsettings.json",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\appsettings.json",
+              "RelativeToolTip": "..\\RestaurantService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-04T15:44:26.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\AuthService\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\AuthService\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T13:36:44.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RestaurantDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\Data\\RestaurantDbContext.cs",
+              "RelativeDocumentMoniker": "..\\RestaurantService\\Data\\RestaurantDbContext.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\Data\\RestaurantDbContext.cs",
+              "RelativeToolTip": "..\\RestaurantService\\Data\\RestaurantDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T16:01:20.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\AuthService\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "Models\\Role.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\AuthService\\Models\\Role.cs",
+              "RelativeToolTip": "Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T13:32:37.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "..\\RestaurantService\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\Models\\Order.cs",
+              "RelativeToolTip": "..\\RestaurantService\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T15:55:31.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MenuItem.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\Models\\MenuItem.cs",
+              "RelativeDocumentMoniker": "..\\RestaurantService\\Models\\MenuItem.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\Models\\MenuItem.cs",
+              "RelativeToolTip": "..\\RestaurantService\\Models\\MenuItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T15:46:39.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "..\\RestaurantService\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\Models\\CartItem.cs",
+              "RelativeToolTip": "..\\RestaurantService\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T15:54:25.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Restaurant.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\Models\\Restaurant.cs",
+              "RelativeDocumentMoniker": "..\\RestaurantService\\Models\\Restaurant.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\RestaurantService\\Models\\Restaurant.cs",
+              "RelativeToolTip": "..\\RestaurantService\\Models\\Restaurant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T15:46:14.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AuthDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\AuthService\\Data\\AuthDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AuthDbContext.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Shubh\\Projects\\Dotnet\\Capstone Project Resturant\\AuthService\\Data\\AuthDbContext.cs",
+              "RelativeToolTip": "Data\\AuthDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T13:41:09.53Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

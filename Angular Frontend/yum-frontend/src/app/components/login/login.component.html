@@ -1,0 +1,31 @@
+<div class="container mt-5" style="max-width:420px">
+  <div class="card shadow-sm">
+    <div class="card-body">
+      <h4 class="card-title mb-4">Login to YUM</h4>
+      <form (ngSubmit)="submit()" [formGroup]="form" *ngIf="form">
+        <div class="mb-3">
+          <label class="form-label">Email</label>
+          <input class="form-control" type="email" formControlName="email" placeholder="test@example.com" />
+          <small class="text-muted d-block" *ngIf="form.get('email')?.invalid && form.get('email')?.touched">Invalid email format</small>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Password</label>
+          <input type="password" class="form-control" formControlName="password" placeholder="test123" />
+          <small class="text-muted d-block" *ngIf="form.get('password')?.invalid && form.get('password')?.touched">Min 3 characters required</small>
+        </div>
+        <div *ngIf="error" class="alert alert-danger small mb-3">{{ error }}</div>
+        <button type="submit" class="btn btn-primary w-100" [disabled]="form.invalid || loading">
+          {{ loading ? 'Logging in...' : 'Login' }}
+        </button>
+        <div class="mt-2 text-center small text-muted">
+          <small *ngIf="form.invalid">Fill email and password (3+ chars)</small>
+        </div>
+      </form>
+      <div class="mt-3 text-center small">
+        Don't have an account? <a routerLink="/register">Register here</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+

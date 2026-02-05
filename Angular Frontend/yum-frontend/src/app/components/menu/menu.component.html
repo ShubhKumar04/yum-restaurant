@@ -1,0 +1,115 @@
+<div class="min-vh-100" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+  <div class="container-fluid py-5">
+    <!-- Header with Back Button -->
+    <div class="d-flex align-items-center justify-content-between mb-5">
+      <div>
+        <button class="btn btn-light btn-lg mb-3" (click)="goBack()">
+          <i class="bi bi-arrow-left"></i> Back to Restaurants
+        </button>
+        <h1 class="display-4 fw-bold text-white mb-0">{{ restaurantName }}</h1>
+        <p class="text-white-50 lead">Explore our delicious menu</p>
+      </div>
+      <div *ngIf="getTotalItems() > 0" class="badge bg-danger rounded-pill" style="font-size: 1.2rem; padding: 0.8rem 1.2rem;">
+        <i class="bi bi-bag-check"></i> {{ getTotalItems() }} items
+      </div>
+    </div>
+
+    <!-- Loading State -->
+    <div *ngIf="loading" class="text-center py-5">
+      <div class="spinner-border text-white" role="status">
+        <span class="visually-hidden">Loading...</span>
+      </div>
+      <p class="text-white mt-3">Loading menu...</p>
+    </div>
+
+    <!-- Error State -->
+    <div *ngIf="error && !loading" class="alert alert-danger alert-dismissible fade show" role="alert">
+      <strong>Error!</strong> {{ error }}
+      <button type="button" class="btn-close" (click)="error = null"></button>
+    </div>
+
+    <!-- Menu Items Grid -->
+    <div *ngIf="!loading && menuItems.length > 0" class="row g-4">
+      <div class="col-lg-4 col-md-6 col-sm-12" *ngFor="let item of menuItems">
+        <div class="card h-100 shadow-lg border-0 menu-card">
+          <div class="card-body d-flex flex-column">
+            <!-- Item Name -->
+            <h5 class="card-title fw-bold text-dark mb-2">{{ item.name }}</h5>
+
+            <!-- Category Badge -->
+            <div class="mb-3">
+              <span class="badge bg-info">Category {{ item.categoryId }}</span>
+            </div>
+
+            <!-- Price -->
+            <p class="card-text mb-3">
+              <span class="badge bg-success" style="font-size: 1.1rem; padding: 0.5rem 1rem;">
+                ${{ item.price | number: '1.2-2' }}
+              </span>
+            </p>
+
+            <!-- Status -->
+            <p class="mb-3">
+              <span *ngIf="item.active" class="badge bg-success">Available</span>
+              <span *ngIf="!item.active" class="badge bg-danger">Unavailable</span>
+            </p>
+
+            <!-- Add to Cart Controls -->
+            <div class="mt-auto">
+              <div *ngIf="getCartCount(item.menuItemId) === 0" class="d-grid">
+                <button 
+                  class="btn btn-primary btn-lg" 
+                  (click)="addToCart(item)"
+                  [disabled]="!item.active">
+                  <i class="bi bi-bag-plus"></i> Add to Cart
+                </button>
+              </div>
+              <div *ngIf="getCartCount(item.menuItemId) > 0" class="d-flex gap-2 align-items-center">
+                <button 
+                  class="btn btn-outline-danger"
+                  (click)="removeFromCart(item.menuItemId)">
+                  <i class="bi bi-dash-circle"></i>
+                </button>
+                <span class="fw-bold text-center flex-grow-1" style="font-size: 1.2rem;">
+                  {{ getCartCount(item.menuItemId) }}
+                </span>
+                <button 
+                  class="btn btn-outline-success"
+                  (click)="addToCart(item)">
+                  <i class="bi bi-plus-circle"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Empty State -->
+    <div *ngIf="!loading && menuItems.length === 0" class="text-center py-5">
+      <div class="mb-4">
+        <i class="bi bi-emoji-laughing" style="font-size: 4rem; color: rgba(255,255,255,0.5);"></i>
+      </div>
+      <h5 class="text-white">No items available</h5>
+      <p class="text-white-50">This restaurant currently has no menu items</p>
+    </div>
+  </div>
+
+  <!-- Checkout Bar (Sticky at bottom when items in cart) -->
+  <div *ngIf="getTotalItems() > 0" class="sticky-bottom bg-dark shadow-lg p-3">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-8">
+          <h6 class="text-white mb-0">
+            You have <span class="badge bg-danger">{{ getTotalItems() }}</span> items in your cart
+          </h6>
+        </div>
+        <div class="col-md-4 text-end">
+          <button class="btn btn-success btn-lg">
+            <i class="bi bi-credit-card"></i> Proceed to Checkout
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
